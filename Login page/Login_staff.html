@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Medicine-Inventory</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="login_staff.css">
+</head>
+
+<body id="body">
+    <nav id ="navigation1">
+        <nav id="logo"><p>hi</p></nav>
+        <p><b>Your Trusted Partner in Medicine Management</b></p></nav>
+
+    <!-- Main Login Container -->
+    <div id="LOGIN">
+
+        <!-- Heading -->
+        <h3 id="heading">
+            <b>Medicine Inventory and Management System</b>
+        </h3>
+
+
+        <!-- User Type Selection -->
+        <div class="type">
+            <button id="Staff" onclick="window.location.href='Login_staff.html'">
+                <b>Staff</b>
+            </button>
+
+            <button id="Administration" onclick="window.location.href='Login_administration.html'">
+                <b>Administration</b>
+            </button>
+        </div>
+
+
+        <!-- Email Input -->
+        <label id="input">Email:</label>
+        <br>
+
+        <input
+            id="Email_input"
+            type="email"
+            name="email"
+            placeholder="Staff Login"
+        >
+
+        <br>
+
+
+        <!-- Password Input -->
+        <label id="input">Password:</label>
+        <br>
+
+        <input
+            id="password_input"
+            type="password"
+            placeholder="********"
+        >
+
+        <br>
+
+
+        <!-- Login Button -->
+        <button id="Login">
+            Login
+        </button>
+
+        <br>
+
+
+        <!-- Forgot Password -->
+        <button id="forgot">
+            Forgot Password
+        </button>
+
+        <br>
+
+
+       
+    </div>
+
+</body>
+</html>
